@@ -1,0 +1,9 @@
+{
+  "name": "gongye-repository-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "共页 US27–US30 仓库协作演示：活动报名与优惠券",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs", "test": "node --test tests/*.test.mjs" }
+}

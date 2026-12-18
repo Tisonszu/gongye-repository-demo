@@ -1,0 +1,10 @@
+--- a/src/pricing.mjs
++++ b/src/pricing.mjs
+@@ -8,6 +8,6 @@
+   }
+   const subtotal = UNIT_PRICE * quantity;
+   const eligible = coupon.trim().toUpperCase() === 'MAN300' && subtotal >= 300;
+-  const discount = eligible ? Math.min(subtotal, 50 * quantity) : 0;
++  const discount = eligible ? 50 : 0;
+   return { quantity, unitPrice: UNIT_PRICE, subtotal, discount, total: subtotal - discount };
+ }
